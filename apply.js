@@ -1,4 +1,4 @@
-// Applications stay closed until after the election. Change to true to open.
+// Archived 2026 election form. Keep closed.
 var APPLICATIONS_OPEN = false;
 var PHONE = '919036047478';
 (function () {
@@ -6,7 +6,7 @@ var PHONE = '919036047478';
   var send = $('send'), err = $('err');
   if (!APPLICATIONS_OPEN) {
     $('closed').hidden = false;
-    send.disabled = true; send.textContent = 'ఎన్నికల తర్వాత ప్రారంభం';
+    send.disabled = true; send.textContent = 'దరఖాస్తులు స్వీకరించడం లేదు';
     $('copy').disabled = true;
     document.querySelectorAll('#f input, #f textarea').forEach(function (e) { e.disabled = true; });
   }

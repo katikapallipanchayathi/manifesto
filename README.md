@@ -1,16 +1,18 @@
-# కటికపల్లి గ్రామ పంచాయతీ — ప్రచార వెబ్‌సైట్
+# జనహిత — వెబ్‌సైట్
 
-Static site (no build step, no dependencies): index.html, style.css, script.js.
+Static site, no build step. GitHub Pages serves the main branch.
+
+| File | Tab |
+| --- | --- |
+| index.html | జనహిత (intent), కార్యక్రమాలు (two programs) |
+| december-2026.html | డిసెంబర్ 2026, first round |
+| sarpanch-elections-2026.html | సర్పంచ్ ఎన్నికలు 2026, archived campaign page |
+| sarpanch-elections-2026-apply.html | archived application form (closed) |
+| apply.html | redirect, so old links keep working |
 
 ## Run on localhost
-    cd katikapalli-site
     python3 -m http.server 8000
-Then open http://localhost:8000 (Windows: use `py -m http.server 8000`).
-
-## Deploy later (any one of these)
-- Netlify / Cloudflare Pages / GitHub Pages: drag-and-drop or connect the folder; publish dir = this folder. Then point your domain's DNS to it.
-- Any shared host: upload the 3 files to public_html.
 
 ## Editing
-index.html is generated from template.html; edit text directly in index.html for small changes.
-Phone number appears in the hero, contact section and footer links (tel:+919036047478, wa.me/919036047478).
+The header, contact block and footer are repeated in each page, so change them in every file.
+For a new round, copy december-2026.html and add its tab to the header of each page.

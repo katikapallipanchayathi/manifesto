@@ -69,3 +69,26 @@ footer .small{font-size:13px;opacity:.8;font-weight:400}
 .card-link{display:inline-block;margin-top:12px;padding:8px 18px;border:2px solid var(--gold);border-radius:999px;background:var(--maroon);color:var(--cream);font-weight:700;font-size:16px;text-decoration:none}
 .card-link:hover{background:#561515}
 .card p.card-note{margin:8px 0 0;font-size:14px;font-weight:700;color:var(--maroon)}
+
+.brand small{display:block;font-size:13px;font-weight:600;color:var(--lgold)}
+.brand .logo{display:block}
+.hero-in .lead{margin:0 auto 24px;font-size:20px}
+.hero.small{padding:40px 0 32px}
+.hero.small h1{font-size:clamp(30px,5vw,48px)}
+.hero.small .quote{margin:0}
+.prose p{margin:0 0 16px;font-size:18px;color:var(--ink)}
+.prose h2{margin-bottom:18px}
+.prose .call-out{margin:26px 0 0;font-size:clamp(20px,3vw,26px);color:var(--maroon)}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));max-width:860px;margin:0 auto}
+.prog{margin:0;text-align:center;font-weight:700;color:#8A5F10}
+.amount{margin:18px 0 26px;padding:20px;text-align:center;background:var(--maroon);border:4px solid var(--gold);border-radius:20px;color:var(--cream)}
+.amount b{display:block;font-size:clamp(44px,9vw,72px);line-height:1.2;font-weight:800;color:var(--lgold)}
+.amount span{font-size:18px;font-weight:600}
+.phones{display:flex;flex-wrap:wrap;justify-content:center;gap:0 56px}
+.phones .phone{font-size:clamp(28px,5vw,40px)}
+.banner{background:#FFE9A8;color:#561515;border-bottom:4px solid var(--maroon);padding:14px 20px;text-align:center;font-size:17px;line-height:1.7}
+.banner b{display:block;font-size:clamp(18px,2.6vw,22px);color:var(--maroon)}
+.sub{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:8px 12px;background:#FFFAEB;border-bottom:2px solid var(--gold)}
+.sub a{padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;color:var(--maroon)}
+.sub a:hover,.sub a.on{background:var(--maroon);color:var(--cream)}
+@media(max-width:1000px){.top{position:static;flex-direction:column;align-items:flex-start;gap:6px}.top nav.tabs{flex-wrap:wrap;width:100%}html{scroll-padding-top:12px}}
