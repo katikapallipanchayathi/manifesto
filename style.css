@@ -92,3 +92,6 @@ footer .small{font-size:13px;opacity:.8;font-weight:400}
 .sub a{padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;color:var(--maroon)}
 .sub a:hover,.sub a.on{background:var(--maroon);color:var(--cream)}
 @media(max-width:1000px){.top{position:static;flex-direction:column;align-items:flex-start;gap:6px}.top nav.tabs{flex-wrap:wrap;width:100%}html{scroll-padding-top:12px}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero-in .logo-big{width:min(300px,74vw);height:auto}
+.hero-in .eyebrow{margin-bottom:16px}
