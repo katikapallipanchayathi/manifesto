@@ -19,9 +19,9 @@
 .orgs th{padding:12px 10px;text-align:left;background:var(--maroon);color:var(--cream);font-weight:700}
 .orgs td{height:54px;padding:8px 10px;border-top:1.5px solid #E9CF95;color:var(--ink);font-weight:600}
 .orgs tbody tr:first-child td{border-top:0}
-.orgs th:first-child,.orgs td:first-child{width:44px;text-align:center}
+.orgs th:first-child,.orgs td:first-child{padding-left:18px}
 .orgs td:last-child{white-space:nowrap}
 .orgs td a{color:var(--maroon);font-weight:700}
 @media(max-width:900px){.entry-grid{grid-template-columns:minmax(0,1fr)}}
 .orgs table{font-size:17px}
-@media(max-width:480px){.orgs table{font-size:15px}.orgs th,.orgs td{padding-left:6px;padding-right:6px}.orgs th:first-child,.orgs td:first-child{width:32px}}
+@media(max-width:480px){.orgs table{font-size:15px}.orgs th,.orgs td{padding-left:6px;padding-right:6px}.orgs th:first-child,.orgs td:first-child{padding-left:14px}}
