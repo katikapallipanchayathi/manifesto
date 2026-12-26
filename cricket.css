@@ -13,3 +13,4 @@
 .facts dd{margin:0;color:var(--ink)}
 .sent{padding:14px 18px;border:2px solid var(--gold);border-radius:14px;background:#FFFAEB;font-weight:600;color:var(--maroon)}
 @media(max-width:700px){.cr-hero{grid-template-columns:1fr}.bat{overflow:visible;max-width:250px}.prizes{grid-template-columns:1fr}.facts div{grid-template-columns:1fr;gap:0}}
+.phones .phone{font-size:clamp(28px,3vw,34px)}

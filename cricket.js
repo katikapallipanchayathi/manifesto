@@ -1,4 +1,5 @@
 // Tournament entry form. Nothing is stored: it opens WhatsApp with the entry filled in.
+var WHATSAPP = '919121778076'; // Praveen
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var err = $('err');
@@ -27,8 +28,7 @@
   $('f').addEventListener('submit', function (e) {
     e.preventDefault();
     var m = build(); if (!m) return;
-    var to = (e.submitter && e.submitter.getAttribute('data-to')) || '919010683303';
-    var url = 'https://wa.me/' + to + '?text=' + encodeURIComponent(m);
+    var url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(m);
     var w = window.open(url, '_blank');
     if (w) { try { w.opener = null; } catch (x) {} } else { location.href = url; } // blocked pop-up: open here
     $('sent').hidden = false;
