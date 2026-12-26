@@ -14,3 +14,12 @@
 .sent{padding:14px 18px;border:2px solid var(--gold);border-radius:14px;background:#FFFAEB;font-weight:600;color:var(--maroon)}
 @media(max-width:700px){.cr-hero{grid-template-columns:1fr}.bat{overflow:visible;max-width:250px}.prizes{grid-template-columns:1fr}.facts div{grid-template-columns:1fr;gap:0}}
 .phones .phone{font-size:clamp(28px,3vw,34px)}
+.entry-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:44px;align-items:start}
+.orgs table{width:100%;margin-top:22px;border-collapse:separate;border-spacing:0;border:2px solid var(--gold);border-radius:14px;overflow:hidden;background:#FFFAEB;font-size:18px}
+.orgs th{padding:12px 14px;text-align:left;background:var(--maroon);color:var(--cream);font-weight:700}
+.orgs td{height:54px;padding:8px 14px;border-top:1.5px solid #E9CF95;color:var(--ink);font-weight:600}
+.orgs tbody tr:first-child td{border-top:0}
+.orgs th:first-child,.orgs td:first-child{width:52px;text-align:center}
+.orgs td:last-child{white-space:nowrap}
+.orgs td a{color:var(--maroon);font-weight:700}
+@media(max-width:900px){.entry-grid{grid-template-columns:minmax(0,1fr)}}

@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="apply.css">
-<link rel="stylesheet" href="cricket.css">
+<link rel="stylesheet" href="cricket.css?v=2">
 </head>
 <body>
 <header class="top">
@@ -104,7 +104,8 @@
 </section>
 
 <section id="entry" class="sec">
-  <div class="wrap narrow">
+  <div class="wrap entry-grid">
+    <div>
     <h2>జట్టు నమోదు ఫారమ్</h2>
     <p class="lead">ఫారమ్ నింపి బటన్ నొక్కండి. మీ వివరాలతో వాట్సాప్ తెరుచుకుంటుంది. అక్కడ సందేశం పంపితేనే నమోదు మాకు చేరుతుంది.</p>
     <form id="f" novalidate>
@@ -137,6 +138,26 @@
       <p id="sent" class="sent" role="status" hidden>వాట్సాప్‌లో సందేశం పంపడం మర్చిపోకండి. వాట్సాప్ తెరుచుకోకపోతే "వివరాలు కాపీ చేయండి" నొక్కండి, లేదా కింది నంబర్లకు ఫోన్ చేయండి.</p>
       <p class="privacy">ఈ పేజీ మీ వివరాలను ఎక్కడా నిల్వ చేయదు. మీరు వాట్సాప్‌లో పంపినప్పుడు మాత్రమే అవి ప్రవీణ్‌కు (+91 91217 78076) చేరతాయి.</p>
     </form>
+    </div>
+    <div class="orgs" id="organizers">
+      <h2>నిర్వాహకులు</h2>
+      <!-- To add an organizer: fill the empty name and phone cells of the next row. -->
+      <table>
+        <thead><tr><th scope="col">సం.</th><th scope="col">పేరు</th><th scope="col">ఫోన్ నంబర్</th></tr></thead>
+        <tbody>
+            <tr><td>1</td><td>లోకేష్</td><td><a href="tel:+919036047478">90360 47478</a></td></tr>
+            <tr><td>2</td><td>భరత్</td><td><a href="tel:+919010683303">90106 83303</a></td></tr>
+            <tr><td>3</td><td>ప్రవీణ్</td><td><a href="tel:+919121778076">91217 78076</a></td></tr>
+            <tr><td>4</td><td></td><td></td></tr>
+            <tr><td>5</td><td></td><td></td></tr>
+            <tr><td>6</td><td></td><td></td></tr>
+            <tr><td>7</td><td></td><td></td></tr>
+            <tr><td>8</td><td></td><td></td></tr>
+            <tr><td>9</td><td></td><td></td></tr>
+            <tr><td>10</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
